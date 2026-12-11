@@ -1,12 +1,12 @@
 # Plain-language editing
 
-Use these comparisons to decide what to cut, what to say directly, and what to keep for precision. Carry over a choice when it addresses the same problem in the new passage. The first pair shows generated prose and a revision prompted by reader feedback. For an approved example of Cole Lyons's voice, see [the author profile](cole-lyons-style.md).
+Reader feedback can point to a cut, an extra word, or a longer sentence. For Cole Lyons's voice, see [the author profile](cole-lyons-style.md).
 
-## Request
+## Cut a list to explain what happens
 
-Cut the long lists, replace phrases such as “priced out of urgency” with plain language, and keep the underlying point.
+A reader asked for shorter lists and plain language in place of phrases like “priced out of urgency.”
 
-## Before
+**Generated passage**
 
 Those details often appear first as ordinary friction. They look too small for strategy and too practical for policy. That is where many safety problems begin, because the institution has distance built into it. Patients, families, front-desk staff, medical assistants, nurses, physicians, digital tools, waiting rooms, coverage rules, and clinic work sit at the front of care. Budgets, dashboards, staffing models, technology roadmaps, compliance review, and executive decisions sit farther back.
 
@@ -14,20 +14,17 @@ Slack enters the institutional line when a signal from the front of care is soft
 
 The translation happens in ordinary language: a fall risk becomes an equipment request, a portal barrier becomes an adoption problem, a repeated alert override becomes user behavior, and a seclusion report becomes documentation. Each translation can determine whether the organization treats an early warning as safety information or waits for harm to repeat.
 
-## Revision
+**Suggested revision**
 
 Patients and staff may see a safety risk before managers hear about it. Their reports can be delayed, misunderstood, or set aside because a fix seems too expensive.
 
 A warning about falls may become a request for new equipment. If the request leaves out the safety concern, managers may treat it as a purchase that can wait. That can delay action while patients remain at risk.
 
-## Decisions to transfer
+**What changed**
 
-- Make the relationship clear. Patients and staff see the risk, and managers receive the report. Retain roles and details that do distinct work for the piece.
-- Develop one example of a safety warning becoming an equipment request. Preserve every item when the brief requires complete coverage.
-- Name the possible cost objection. “Seems too expensive” keeps the judgment with the reviewer. Check that the context supports this reading.
-- Explain how losing the safety concern can delay action. Keep “may” and “can” where the source describes a possibility.
+The four examples illustrate the same problem. Following one warning from patients and staff to managers shows how a missing detail can delay action. Keep items that supply distinct evidence or meet a coverage requirement.
 
-The revision is 66 words and the rejected passage is 156. Judge the new passage by whether the reader can explain what happens to the warning and why that matters. Preserve terminology, imagery, and examples that carry meaning or supply required evidence.
+“Seems too expensive” attributes a judgment to the reviewer. Use that reading only if the context supports a cost objection. “May” and “can” keep the example hypothetical.
 
 ## Precision can require an added word
 
@@ -39,11 +36,11 @@ The revision is 66 words and the rejected passage is 156. Judge the new passage 
 
 > Reporting only how many appointments were offered can hide whether residents could use them.
 
-The author supplied and approved “only,” which limits the criticism to reporting appointment counts alone. Add a qualifier when the intended claim requires it. For local work, keep effective wording around the change and verify any applicable length limit.
+The author's “only” limits the criticism to relying on appointment counts alone. Cutting it to save a word would broaden the claim.
 
 ## Learn from a preferred rewrite
 
-The reader found a shortened repair example mentally taxing despite its improved substance. The assistant then tried shorter sentences. The reader supplied the alternative below, which adds context and joins related thoughts.
+When the reader found a repair example hard to follow, the assistant tried shorter sentences.
 
 **Assistant wording**
 
@@ -53,15 +50,10 @@ The reader found a shortened repair example mentally taxing despite its improved
 
 > A tenant may get three updates about the status of their leaking window while the rain is still coming in. The system shows the job is done, but in reality the request has only been sent to the contractor.
 
-**Suggested ending that the reader accepted**
+**Assistant's ending, accepted by the reader**
 
 > Some repairs take longer than others, so a delay alone does not mean the problem is being ignored.
 
-The reader supplied the first two sentences and accepted an ending suggested by the assistant. Use each as evidence for the choices in this passage.
+The reader added what the updates were about and joined the displayed status to the contractor handoff. That puts the discrepancy in one sentence. In the ending, “alone” limits what a delay proves, and the passive voice keeps attention on the problem.
 
-- Give the reader enough context. The additions “about the status of their” and “the rain is still coming in” make the scene easier to follow.
-- Join related thoughts where the reader benefits from seeing them together. “But in reality” connects the displayed status with what happened. Evaluate that connection before splitting the sentence.
-- Say what the record shows in plain language. “The system shows the job is done” lets the reader see the mismatch with the contractor handoff.
-- Keep limits and emphasis in view. “Alone” restricts the conclusion about delay. Passive voice keeps attention on the problem.
-
-The fictional rewrite also changes “might show” to “shows.” In a new task, match the certainty to the new evidence. Apply supported preferences in context and use reader feedback to assess the result.
+The reader also changed “might show” to “shows” in this fictional example. A factual account needs evidence for that increase in certainty.

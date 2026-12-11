@@ -1,50 +1,49 @@
 # Write with Purpose
 
-Write with Purpose helps you develop an idea or revise a draft for the people who will read it. Both Codex skills check whether the finished text makes the author's point and whether the evidence and qualifications still support it.
+Two Codex skills help you draft and revise prose for a specific reader. Both preserve your voice and check what your evidence supports.
 
 | Skill | When to use it |
 | --- | --- |
 | [write-with-purpose](skills/write-with-purpose/SKILL.md) | Draft from notes, develop an unsettled idea, or make a substantial rewrite. |
-| [edit-with-purpose](skills/edit-with-purpose/SKILL.md) | Correct, polish, or improve an existing draft at the depth the request allows. |
+| [edit-with-purpose](skills/edit-with-purpose/SKILL.md) | Review a draft, fix a specific problem, or improve the argument, structure, or wording. |
 
 The package includes optional Python helpers for checking declared constraints and applying reproducible file edits. This repository also holds the research toward a broader writing harness, including experiments on document forms and paragraph functions.
 
-The latest documented release is 0.6.0-alpha.7. [Implementation and preservation notes](docs/releases/0.6.0-alpha.7.md)
+**[Download v0.6.0](https://github.com/ajhcs/write-with-purpose/releases/tag/v0.6.0)** · [Release notes](docs/releases/0.6.0.md)
 
 ## Install
 
-Ask Codex:
+You can ask Codex to install either skill or both.
 
 ```text
 Use $skill-installer to install skills/write-with-purpose and
-skills/edit-with-purpose from ajhcs/write-with-purpose into
+skills/edit-with-purpose from ajhcs/write-with-purpose at tag v0.6.0 into
 ~/.agents/skills for the current user.
 If either is already installed, preserve the old copy before replacing it.
 ```
 
-The skills are available on your next turn. Each can be installed independently; keep one user-wide copy of each to avoid competing versions. The helpers require Python 3 and use only its standard library.
+Keep one user-wide copy of each skill to avoid competing versions. The optional helpers use only the Python 3 standard library.
 
-## Describe the writing you want to review
+## Describe the audience and purpose
 
-Give Codex the material, the intended reader, and what you want the reader to understand or do. Say how you'll judge the result and name any binding limits, required wording, or fixed section order. Give Codex room to make editorial choices within those constraints. [Prompting GPT-6.2 in Codex](https://learn.chatgpt.com/guides/prompting-gpt-6-2-astra)
+Say who will read the piece and what they need to understand or do. Identify any background meant only for the writer. Specify limits, required wording, or a template when they matter.
 
-**Draft an explanation**
+**Draft a public notice from internal notes**
 
 ```text
-Use $write-with-purpose to turn these notes into an explanation for
-clinic managers who are new to our scheduling export. A manager should
-be able to tell which records the export includes and when to check
-the original schedule. Use only the supplied notes and keep the body
-under 250 words.
+Use $write-with-purpose to write a two-sentence notice for library members.
+Online renewals are unavailable Tuesday from 9 a.m. to noon. Current cards
+still work. Members can renew at any branch with a photo ID.
+Staff only — the vendor contract comes up for review on Thursday.
 ```
 
-**Improve an existing piece**
+**Check a proposed edit**
 
 ```text
-Use $edit-with-purpose to strengthen this recommendation for a review
-committee. A committee member should be able to say what I propose,
-what evidence supports it, and what would change my recommendation.
-Preserve my position and keep each qualification with the claim it limits.
+Use $edit-with-purpose to review this sentence for a report to tenants.
+“We interviewed 18 of the 60 tenants who signed up, and 12 of those
+interviewed preferred a morning visit.” My colleague suggests “Most
+tenants prefer a morning visit.” Is that stronger? Give me advice only.
 ```
 
 **Learn from an edit**
@@ -55,24 +54,13 @@ choice. Give me a fresh passage to practise the same decision, and let me
 attempt it before showing a solution.
 ```
 
-A punctuation-only request stays local. For a substantial review, name the question that deserves deeper reasoning, such as why two sources differ or which condition would change a recommendation. Use Medium for a quick survey, High for a contested issue that spans several sources, and consider Extra High when several issues interact. On work that splits cleanly, ask Codex to use subagents as needed for independent source questions or a fresh reader review. [Reasoning effort and parallel work](https://learn.chatgpt.com/guides/prompting-gpt-6-2-astra#match-reasoning-effort-to-the-task)
+## What to look for
 
-For a rendered report or handout, share a sample layout and specify where it will be read. Tell Codex what must remain legible at that size and which links or controls a reader needs to use. Ask it to inspect the export and correct any problems it finds. Reserve project instructions in `AGENTS.md` for conventions a future task would need, such as controlled terminology or a required reporting template.
+The library notice should tell members how to renew during the outage and leave out the contract review. The proposed tenant edit overstates the evidence. Twelve of the 18 interviewees preferred mornings. The interviews tell us nothing about the preferences of the other 42 people who signed up.
 
-## How the skills approach the work
+A correction can be as small as a comma. For a broader revision, compare what the reader can explain before and after the change. In [one essay comparison](skills/write-with-purpose/references/structure-and-purpose.md#compare-passages-in-context), both passages said the writer needed to check the work. Only one explained why working faster made the check more valuable.
 
-Both skills use the brief to decide which editorial checks matter.
-
-| Rule | What it means in practice |
-| --- | --- |
-| Scope | Make the specified correction or look across the whole piece for improvements when the brief opens up the reasoning or structure. |
-| Author's contribution | Build from the author's position and actual reasons. A new interpretation stays provisional until the author adopts it. |
-| Consequential changes | Compare the actual passage in context and see what a reader can understand or do after the change. |
-| Ambiguity | Resolve competing readings when they change a claim or action. In an annotation study, retain relevant disagreements for investigation. |
-
-The supporting references make these decisions more concrete. For example, saying that an author *still needs* to check a result can lose an earlier explanation of why faster output makes those checks more valuable. A smoother sentence can preserve the duty while weakening the argument.
-
-Read the final prose as a whole and review source fidelity, factual support, and declared limits. An argument can be memorable after reading a report even if the author first encountered it elsewhere. The rewrite can preserve that distinction while keeping useful changes.
+If a fact is missing, the skills finish the parts they can support and flag the gap separately. For an independent read, ask a subagent to review the draft against the brief before seeing earlier judgments.
 
 ## Work in the author's voice
 
@@ -141,7 +129,7 @@ The [research and coding index](docs/writing-harness/work-index.md) links the co
 
 In a [blinded author review](experiments/blind-longform-2026-11-16/review/unblinded-results.md), the alpha.6 writer was preferred in six rated passages, its baseline in three, and the original once. All ten judgments concern passage comparisons, and both rewrite conditions used the writer skill. They do not establish an editor result or a preference for complete rewritten works.
 
-That feedback led to the three reference refinements documented in alpha.7. [Two-Astra review](experiments/author-feedback-debate-2026-11-16/report.md)
+That feedback led to the three reference refinements documented in [alpha.7](docs/releases/0.6.0-alpha.7.md). [Two-Astra review](experiments/author-feedback-debate-2026-11-16/report.md)
 
 The paragraph-coding pilot did not demonstrate better agreement after a rule revision. [Paragraph-coding pilot](experiments/rule-calibration-2026-11-16/report.md)
 
@@ -158,6 +146,8 @@ python3 -m unittest discover -s experiments/corpus-analysis-2026-11-16/tests -v
 python3 -m unittest discover -s experiments/rule-calibration-2026-11-16/analysis -p 'test_*.py' -v
 ```
 
-The 74 tests cover the helpers and research contracts. CI runs those suites on Linux and Windows. Assess author preference and writing quality using the delivered prose.
+The 74 tests cover the helpers and research contracts. CI runs those suites on Linux and Windows.
+
+For prompt changes, try one change at a time on the same briefs with the same model and reasoning settings. Compare the actual drafts for audience, factual support, and compliance with the brief. The examples above give you starting points. See OpenAI's [GPT-6.3 prompting guidance](https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra#prompting-best-practices).
 
 The canonical instructions live in `skills/`. Keep the shared author and structure references identical across both skills so either remains independently installable. Research snapshots preserve the rules and outputs used at each stage; make new revisions in the canonical sources and retain the original experimental records.
