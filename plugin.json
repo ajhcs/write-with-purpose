@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "write-with-purpose",
-  "version": "0.6.0-alpha.7",
-  "description": "Draft from notes, develop an idea, or revise existing prose for a specific reader. Check the finished writing against the author's intent, evidence, and constraints.",
+  "version": "0.6.0",
+  "description": "Draft from notes, develop an idea, or review and revise prose for a specific audience.",
   "author": {
     "name": "ajhcs",
     "url": "https://github.com/ajhcs"
@@ -20,7 +20,7 @@
       "interface": {
         "displayName": "Write with Purpose",
         "shortDescription": "Draft and revise prose for its intended reader.",
-        "longDescription": "Develop a draft from the author's ideas or improve an existing draft, from a targeted correction to a stronger argument. Preserve the author's voice and the scope of the evidence. Check the delivered text against the brief.",
+        "longDescription": "Turn notes into a draft, get editorial advice, or revise a passage. Keep your voice, separate private notes from the copy, and check proposed claims against the evidence.",
         "developerName": "ajhcs",
         "category": "Productivity",
         "capabilities": [

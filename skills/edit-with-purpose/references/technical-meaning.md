@@ -1,17 +1,16 @@
 # Technical meaning
 
-Use this reference to check whether a revision changes a consequential claim. A reader should be able to identify what happened or is proposed, who it concerns, and the conditions under which it holds.
+Compare the revision with the source wherever a change could alter the reader's conclusion or action. Check factual accuracy separately. A faithful edit can repeat an error. Correct it when the brief and evidence allow, or flag the conflict for the author.
 
-## Compare the affected relationship
+## Where meaning can shift
 
-Keep adopted definitions and terminology stable where the distinction matters. Track the actor, action, affected entity, time, negation, and degree of certainty. Bind quantities to their subjects, properties, units, denominators, periods, and operating conditions. Preserve inclusive and exclusive bounds and the force of permission, recommendation, prediction, and requirement.
+- **Scope.** Keep defined terms consistent. Check who did what to whom and which claim a negation, time limit or condition modifies.
+- **Quantities.** “At least 10” includes 10. “More than 10” excludes it. Even when digits match, check the measure, units, denominator, period and operating conditions. A valid conversion can change the digits.
+- **Authority and evidence.** Distinguish permission, recommendation, requirement and prediction. “The system must respond within two seconds” specifies a requirement. Claiming the system met it needs evidence of performance.
+- **Records.** An undocumented event remains unknown without other evidence. In clinical prose, preserve the subject and stage of investigation. Replacing “previously suspected” with “currently confirmed” changes both timing and certainty.
 
-In engineering or policy, a requirement, proposal, observation, and demonstrated result each make a different claim. A record of an action and the underlying event can also differ. In clinical material, preserve the subject, assertion state, current or historical context, and stage of investigation. Treat missing documentation as unknown unless the evidence establishes the event's status.
+## Author corrections
 
-## Check what the revision adds or drops
+“An argument that stayed with me from the report” leaves open when the writer first encountered it. Remove an unsupported “first” even if the author preferred the revised paragraph overall. Keep the useful changes around it.
 
-Compare the before and after with the source. Matching digits can hide a change in denominator or subject. A supported paraphrase or conversion can preserve the claim with different words or units. A concise edit can leave peripheral detail out. Retain evidence and qualifications when omission would change the conclusion, its scope, or the reader's action.
-
-A claim that an argument “stayed with me from” a report leaves open when the writer first encountered it. Preserve that distinction. When an author corrects a disclaimer, carry through the claim at its supported scope and retain applicable qualifications. Repair an unsupported addition while keeping other useful changes.
-
-Check fidelity and factual validity separately. Correct a factual issue when the task and evidence support the correction. Identify material conflicts that remain and stay within the authorized research scope.
+If the author disputes a disclaimer, follow the correction at its stated scope. Removing “I never enrolled” gives no basis for claiming a degree. Retain independent qualifications that still matter.

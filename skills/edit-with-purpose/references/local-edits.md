@@ -1,6 +1,6 @@
 # Local edits and change measurement
 
-Use the optional Python 3 helper when the task needs reproducible exact-span changes to a UTF-8 file or a measurement of an existing revision.
+The optional Python 3 helper replays exact edits or measures an existing revision. Files must be UTF-8.
 
 ```text
 python <editor-skill>/scripts/edit_locally.py original.txt --plan edits.json --output edited.txt
@@ -9,25 +9,27 @@ python <editor-skill>/scripts/edit_locally.py original.txt --compare existing-ed
 
 ## Reconstruct a revision
 
-Use `--plan` to replay selected changes against the original bytes. Provide a new path with `--output` to save the result. Omitting `--output` checks the plan and reports its candidate without writing it. The helper preserves the source, the plan file, and any existing destination.
+With `--plan`, omit `--output` for a dry run or specify a new file. The helper never overwrites an existing file.
 
-The plan contains the original bytes' SHA-256 and an array of edits.
+This plan applies the [one-word correction](plain-language-edit.md#precision-can-require-an-added-word) to the following line with no trailing newline or BOM.
+
+```text
+Reporting how many appointments were offered can hide whether residents could use them.
+```
 
 ```json
 {
-  "source_sha256": "<64-character SHA-256 of the original bytes>",
+  "source_sha256": "09a794ef9e4bdc65367c2b719c4d4b31538506b4ef62c924f499acfbd3fb6b47",
   "edits": [
-    {"start": 0, "end": 1, "before": "<source substring>", "after": "<replacement>", "reason": "<what the edit accomplishes>"}
+    {"start": 10, "end": 10, "before": "", "after": "only ", "reason": "Limit the criticism to reporting counts alone."}
   ]
 }
 ```
 
-Calculate the offsets from the decoded source. Start is inclusive and end is exclusive, both in zero-based Unicode code points. Set `before` to the exact slice. Use an empty `before` and equal offsets for an insertion, or an empty `after` for a deletion. The helper rejects a stale hash, mismatch, unchanged replacement, overlap, shared starting offset, invalid UTF-8, or malformed plan. It preserves text outside the selected spans, including whitespace and line endings.
+Hash the original bytes. Decode them without normalizing line endings or stripping a BOM. Count zero-based Unicode code points in the original for every edit. Each `before` must match the exact slice from `start` inclusive to `end` exclusive.
 
-Use a whole-passage replacement when it best represents an authorized reorganization. An empty edit array keeps the source whole. Decide the editorial scope before choosing how to record the change.
+Use exactly the fields shown and a nonblank reason. Insert at equal offsets with empty `before`, delete with empty `after`, or leave `edits` empty to preserve everything. The helper rejects stale hashes, mismatches, unchanged replacements, overlaps and shared starts. Text outside the selected spans stays intact.
 
 ## Measure and read the result
 
-Use `--compare` for an existing candidate. The report measures differences. Reproducibility of a sequence of edits requires a plan. The word counts use whitespace-separated tokens. Inserted and deleted counts use deterministic token alignment, and a plan report shows selection extent within original blank-line blocks.
-
-Read the revision in context to see what the selected changes did. Measure growth or reduction when it matters to the brief. The receipt can establish exact replay and the reported measurements. Use the source and the actual passage to assess meaning, correctness, and usefulness.
+`--compare` is read-only. Both modes align whitespace-separated tokens to estimate insertions and deletions. Only a plan records exact spans and the share of each blank-line block selected. Selecting a whole passage can be appropriate for a reorganization. These measurements cannot judge editorial quality.
